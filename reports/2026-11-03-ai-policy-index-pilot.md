@@ -137,7 +137,7 @@ Original wording: “AI-generated works that have been covered by professional p
 
 Wikidata: No corresponding item confirmed by the page properties and exact-title item search. Leave item selection for review.
 
-⏸️ Hold, [pending confirmation vote](https://commons.wikimedia.org/wiki/Commons:Requests_for_comment/Policy_update_for_AI_content#Confirmation_vote)
+🟰 No change ([confirmation vote](https://commons.wikimedia.org/wiki/Commons:Requests_for_comment/Policy_update_for_AI_content#Confirmation_vote) failed)
 
 ## Local convention, essay and status review
 
