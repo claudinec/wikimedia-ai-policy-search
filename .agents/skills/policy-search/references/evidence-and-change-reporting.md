@@ -10,6 +10,18 @@ For each candidate, retain site/family/code, discovered and canonical titles, pa
 
 A stable identity is **site plus page ID** when available, with one or more section-level provision keys; also keep discovered title, current canonical title and move history. When page IDs or anchors cannot be resolved, record an unresolved identity rather than assuming a deletion or match from similar titles. The same rule found by two search routes is one inventory item with both routes; distinct operative sections must remain distinguishable.
 
+## Coverage across batches
+
+Report the following denominators separately, including work still pending. A full site search and an indexed-page review answer different questions.
+
+| Check | Count and reconcile |
+| --- | --- |
+| Indexed pages | Occurrences per table, unresolved targets, unique canonical pages, histories checked through cutoff, outstanding diffs and failed fetches |
+| Catalogue accuracy | Rows reviewed against local evidence, provision/table checks still due, stale summaries, status/date or target errors and missing thematic rows |
+| Discovery | Eligible sites by family, selected batch, unstarted, partial, failed and complete sites in the batch and across the cycle |
+
+Record the last reviewed revision pair, comparison window, intervening history coverage, local class and disposition for each indexed page. Keep a separate decision for each occurrence and applicable provision/table pair, including absent rows. Count one local change once even when it affects several rows. Label a newly detected discrepancy of unknown age accordingly. A change to guidance can warrant a catalogue correction without any adopted-policy change.
+
 ## Independent comparisons
 
 1. **Local-rule inventory:** compare accepted, directly verified entries against the previous accepted complete baseline. Material policy changes are adoption, substantive amendment of operative wording, repeal, or formal status change—each supported by dated before/after page or revision evidence. Track newly discovered **older** rules, page moves, cosmetic revisions, and unresolved or failed checks separately. Revision churn is not automatically an operative change.
@@ -21,7 +33,7 @@ Only an explicitly accepted, complete run may replace the complete comparison ba
 ## Dated working-note outline
 
 - Date, run and baseline IDs, scope/time boundary, methods/recipe version, catalogue revision, and a prominent *working notes—not an official index* label.
-- Per-family/site coverage: enumerated, attempted, completed, partial, failed, with limitations and actual request totals.
+- Coverage for each requested check as above, with limitations, actual request totals and the next unfinished work. Label skipped checks explicitly.
 - Adopted rules: verified new adoption, substantive amendment, repeal or status change, with original title, URL/anchor, status evidence, short explanation and previous/current revisions.
 - Catalogue gaps: new, continuing (compact appendix), now covered, and uncertain matches; do not mix these with policy changes.
 - Non-binding guidance and proposals: distinct labelled sections. Other events: newly discovered older rules, moves and cosmetic changes.
