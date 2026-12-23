@@ -1,12 +1,13 @@
 # AI policy discovery across smaller Wikimedia projects — December 2026
 
-**Partial working notes for human review.** Batches 1–6 of the [December expansion](2026-12-22-discovery-scope.md) reached **150 of 700 additional sites**. This report covers observations on 22 December UTC. It tracks discrepancies with the [Meta catalogue](https://meta.wikimedia.org/w/index.php?oldid=31435557). There is no accepted complete baseline for measuring changes to local rules.
+**Partial working notes for human review.** Batches 1–9 of the [December expansion](2026-12-22-discovery-scope.md) reached **225 of 700 additional sites**. This report covers observations on 22–23 December UTC. It tracks discrepancies with the [Meta catalogue](https://meta.wikimedia.org/w/index.php?oldid=31435557). There is no accepted complete baseline for measuring changes to local rules.
 
 **Priorities for review**
 
 1. Correct the Belarusian edition and target for the existing speedy-deletion entry.
-2. Consider adding the Bengali biography policy’s image provision and the Banjar notability guideline’s AI section. Both predate this search.
-3. Check the status of Persian Wiktionary and German Wikiversity guidance. Assess the four Wikipedia drafts or proposals and the Czech Wikiversity discussion separately from adopted rules.
+2. Review the Spanish and Persian Wikibooks policies for the other-projects table. Spanish Wikibooks also has a separate speedy-deletion criterion.
+3. Consider adding the Bengali biography policy’s image provision and the Banjar notability guideline’s AI section. Both predate this search.
+4. Check the status of Persian Wiktionary and German Wikiversity guidance. Keep draft policies, strategy options and discussion proposals separate from adopted rules.
 
 ## Catalogue correction
 
@@ -15,6 +16,18 @@
 The [local rule, § А12](https://be-tarask.wikipedia.org/w/index.php?oldid=2657842#А12._Неякасныя_старонкі,_згенэраваныя_ШІ) covers clearly LLM-generated, unreviewed low-quality pages that would fail reasonable human review. The page carries the local [rule template](https://be-tarask.wikipedia.org/wiki/Шаблён:Правіла) and [rules category](https://be-tarask.wikipedia.org/wiki/Катэгорыя:Вікіпэдыя:Правілы). The [13 January implementation diff](https://be-tarask.wikipedia.org/w/index.php?oldid=2566240&diff=2652082) added А12. The parent links to [Q4664109](https://www.wikidata.org/wiki/Q4664109).
 
 **Review action.** Correct the edition label and both interwiki prefixes to `be-tarask:`, keeping the section anchor. Count this as a misdirected existing entry. No conclusion follows about equivalent rules on the other Belarusian edition.
+
+## Wikibooks policies missing from the catalogue
+
+Both pages were absent from the [other Wikimedia projects table](https://meta.wikimedia.org/w/index.php?oldid=31435557#Other_Wikimedia_projects) on 23 December. The dates below describe local decisions. Neither date establishes when a catalogue gap first arose.
+
+**Spanish Wikibooks.** The [16 July 2026 vote](https://es.wikibooks.org/w/index.php?oldid=427996#Resultado) closed with two votes in favour and none against (“aprobada”). [Política sobre el uso de inteligencia artificial generativa](https://es.wikibooks.org/w/index.php?oldid=428013#Generación_de_contenido) carries the [`{{oficial}}` banner](https://es.wikibooks.org/w/index.php?oldid=431586). It bars generating or summarising content with generative AI and pasting generated text directly. Editors must write and verify the content themselves. [Translations](https://es.wikibooks.org/w/index.php?oldid=428013#Traducción) require human review. [Enforcement](https://es.wikibooks.org/w/index.php?oldid=428013#Detección_y_aplicación) cautions against relying on detectors and calls for good-faith discussion. No Wikidata item was returned. Check [Q137217991](https://www.wikidata.org/wiki/Q137217991) for a possible match.
+
+The same project has a separate [speedy-deletion criterion G13](https://es.wikibooks.org/w/index.php?oldid=437111#G13) for AI-created content (“Contenido creado por inteligencia artificial”). The [31 July edit](https://es.wikibooks.org/w/index.php?oldid=427737&diff=429708) added it to [Política de borrado](https://www.wikidata.org/wiki/Q5009984) after the 16 July vote. Record both provisions and keep the dates distinct.
+
+**Persian Wikibooks.** The [operative section](https://fa.wikibooks.org/w/index.php?oldid=136513#استفاده_از_هوش_مصنوعی_و_ترجمه_ماشینی_در_ویکی‌کتاب) of *سیاست جلوگیری از گسترش محتوا با کمک هوش مصنوعی و ترجمه ماشینی* prohibits using AI or machine translation to produce content (“ممنوع است”). Sanctions may include a permanent block. The [November text](https://fa.wikibooks.org/w/index.php?oldid=136159) already contained the prohibition. On 23 December 2026 the [discussion closed as accepted](https://fa.wikibooks.org/w/index.php?oldid=136507&diff=136511), the [policy banner was added](https://fa.wikibooks.org/w/index.php?oldid=136159&diff=136513) and the [policy index](https://fa.wikibooks.org/w/index.php?oldid=136514) listed the page. Its sitelink is on [Q137217991](https://www.wikidata.org/wiki/Q137217991).
+
+**Review the closure carefully.** The [closing statement](https://fa.wikibooks.org/w/index.php?oldid=136511) says three months elapsed. The [opening revision](https://fa.wikibooks.org/w/index.php?oldid=136148) dates to 30 October, less than eight weeks earlier. The only visible support vote and the closure bear the same signature. There are no opposing votes on that page. Record the published local status and avoid implying widespread participation.
 
 ## Provisions missing from the catalogue
 
@@ -43,6 +56,8 @@ The [communications section](https://fa.wiktionary.org/w/index.php?oldid=919527#
 | Bengali Wikipedia, May 2025 | [এআই বিষয়ক নীতিমালা](https://bn.wikipedia.org/w/index.php?oldid=8176710) would bar unchecked AI references and unedited translations. It allows drafts and translation assistance subject to verification and correction. | Marked [`{{Draft proposal}}`](https://bn.wikipedia.org/w/index.php?oldid=5709656) and listed in the [draft proposals category](https://bn.wikipedia.org/wiki/বিষয়শ্রেণী:উইকিপিডিয়ার_খসড়া_প্রস্তাব). The [linked discussion](https://bn.wikipedia.org/w/index.php?oldid=9347472#প্রস্তাবনা:এআই_বিষয়ক_নীতিমালা) showed no adoption closure. Check whether the draft is still active. No Wikidata item was returned. |
 | Bengali Wikipedia, May 2026 | [বৃহৎ ভাষার মডেলের সাহায্যে নিবন্ধ তৈরি](https://bn.wikipedia.org/w/index.php?oldid=8925751) would prohibit generating whole new articles, allow checked improvements to existing articles and human-reviewed translations, and provide for restrictions after repeated violations. | The page displays both [`{{প্রস্তাবিত}}`](https://bn.wikipedia.org/w/index.php?oldid=8533939) (proposed) and [`{{Guideline}}`](https://bn.wikipedia.org/w/index.php?oldid=1514453). The [5 May edit](https://bn.wikipedia.org/w/index.php?oldid=8925748&diff=8925751) replaced “খসড়া” (draft) with “প্রস্তাবিত” (proposed). The talk page and linked LLM translation guide returned missing. Review as a proposal pending evidence of agreement. The [Q137217991](https://www.wikidata.org/wiki/Q137217991) sitelink cannot settle its status. |
 | Czech Wikiversity | [Návrh doporučení – povinnost přiznat použití generativní umělé inteligence](https://cs.wikiversity.org/w/index.php?oldid=151047#Návrh_doporučení_-_povinnost_přiznat_použití_generativní_umělé_inteligence) proposes that readers be able to identify generated passages and the tool used without examining the edit history. | A 24 September discussion proposal for a recommendation (“nikoli zatím závazné pravidlo”). Its subject is mainspace content. Review whether a discussion alone meets the catalogue's inclusion standard. |
+| Irish Wikipedia | [Straitéis Vicipéide 2026–2029 § Intleacht shaorga](https://ga.wikipedia.org/w/index.php?oldid=1347183#Intleacht_shaorga) reports an earlier meeting agreement against LLM-written encyclopaedia content. It presents options ranging from a total ban to reviewed translation with disclosure. | The strategy explicitly says “Teastaíonn polasaí foirmiúil anois” (a formal policy is now needed). Its [talk page](https://ga.wikipedia.org/w/index.php?oldid=1347181) invites initial feedback. The [town hall](https://ga.wikipedia.org/w/index.php?oldid=1347185#Meaisínaistriúcháin_agus_aistriúcháinis) also discusses translation tools. The reported meeting agreement was not independently verified. Track as a draft strategy with open policy options. |
+| Spanish Wikisource | A [March 2024 Café discussion](https://es.wikisource.org/w/index.php?oldid=1619234#Traducciones_automáticas._Llamar_a_elecciones_de_cualquier_cosa.) proposed a warning or ban on machine and AI translations (“prohibición/advertencia general”). A [December 2024 reply about the Tao Te King](https://es.wikisource.org/w/index.php?oldid=1669140#Nueva_Creación_de_la_Página) objected to a ChatGPT translation and requested a verifiable text. | A discussion and an individual case. The [translation instructions](https://es.wikisource.org/w/index.php?oldid=1691677) and [guide for translators](https://es.wikisource.org/w/index.php?oldid=1691676) did not establish adoption of the suggested restriction. Check for a later decision before listing it as a general rule. |
 
 The Afrikaans and Assamese drafts had no linked item in the returned page properties. Check possible matches against [Q119702818](https://www.wikidata.org/wiki/Q119702818) and [Q137217991](https://www.wikidata.org/wiki/Q137217991) before considering a sitelink. An unlinked page does not establish a missing item.
 
@@ -61,6 +76,15 @@ Two English-language pages contain relevant wording. Keep these outside the adop
 - **Dagbani Wikipedia.** [Image use policy § AI-generated images](https://dag.wikipedia.org/w/index.php?oldid=74432#AI-generated_images) advises against use without assurance that the training images are free or public domain. The only revision, from 23 August 2023, identifies itself as English Wikipedia policy. The [local list](https://dag.wikipedia.org/w/index.php?oldid=71602) likewise describes English Wikipedia. The image page’s talk page returned missing.
 - **Kadazandusun Wikipedia.** [Reliable sources § Spurious sources produced by machine learning](https://dtp.wikipedia.org/w/index.php?oldid=15340#Spurious_sources_produced_by_machine_learning) warns of fabricated references and discusses checking sources. The single revision dates to 15 August 2024. The page includes guideline markup, but no separate confirmation of local adoption was found in the [policy overview](https://dtp.wikipedia.org/w/index.php?oldid=23951) or via its missing talk page.
 
+## Examples of local practice
+
+These observations help explain how smaller projects handle AI in practice. They do not establish project-wide rules.
+
+- **West Frisian Wikipedia.** In a [2024 discussion](https://fy.wikipedia.org/w/index.php?oldid=1180131#ChatGPT_%28keunstmjitte_yntelliginsje%29), an editor described using ChatGPT to draft articles in Frisian. Others raised factual reliability and the need to check unfamiliar claims.
+- **Gan Wikipedia.** A contributor to [贛語本字](https://gan.wikipedia.org/w/index.php?oldid=405371) identifies comparative linguistic material generated by Doubao, warns of errors and bias, and asks readers to check original sources. The disclosure applies to one part of the page.
+- **Persian Wikisource.** A [September 2026 deletion nomination](https://fa.wikisource.org/w/index.php?oldid=303181#کتاب:دوره_ای_در_معجزات) cited an AI translation. Neither that nomination nor the [translation guidance](https://fa.wikisource.org/w/index.php?oldid=299021) establishes an AI-specific deletion criterion.
+- **Ghanaian Pidgin Wikipedia.** [Help:CS1 errors](https://gpe.wikipedia.org/w/index.php?oldid=75774#Check_%7Cisbn=_value) treats a bad ISBN as a reason to check surrounding text for possible hallucinations. [Wikipedia:Stub](https://gpe.wikipedia.org/w/index.php?oldid=119673#Cutting_down_problem_articles_%28stubbing%29) gives AI filler as an example of material whose removal may leave a short, verifiable article. Both are practical guidance. The linked page on signs of AI writing returned missing.
+
 ## Local competition rules
 
 These provisions apply to specific events. They give evidence of local practice but do not establish project-wide restrictions.
@@ -74,10 +98,11 @@ These provisions apply to specific events. They give evidence of local practice 
 | Bengali Wiktionary | The [2026](https://bn.wiktionary.org/w/index.php?oldid=514194) and [2025](https://bn.wiktionary.org/w/index.php?oldid=454701) entry competitions address LLM and machine translation use in judging submissions. |
 | Toba Batak Wikipedia | [Contest instructions](https://bbc.wikipedia.org/w/index.php?oldid=10361) and [FAQ, question 6](https://bbc.wikipedia.org/w/index.php?oldid=10360) prohibit AI or machine translation in the translation competition and warn of possible disqualification. |
 | Betawi Wikipedia | [WikiSeratSerèt rules](https://bew.wikipedia.org/w/index.php?oldid=28502) and the [Indonesian version](https://bew.wikipedia.org/w/index.php?oldid=28509) discourage AI or machine translation. The wording is advisory. |
+| Gorontalo Wikipedia | The [2026 Asian Month instructions](https://gor.wikipedia.org/w/index.php?oldid=68932) appear to require AI-assisted articles to follow local rules (“musti modudu'a tinepo Wikipedia”). The [policy overview](https://gor.wikipedia.org/w/index.php?oldid=56255) did not establish a specific AI rule. Confirm the translation and applicable restrictions locally. |
 
 ## Scope and coverage
 
-The two runs used policy-search 0.2.0, Codex CLI 0.179.0 and project Python 3.14.10. Each checked the [frozen plan](2026-12-22-discovery-scope.md) against fresh SiteMatrix data. The same 808 eligible database names were present, including the separate 108-site pilot. Batches 1–6 are disjoint. All selected sites remained eligible. The [catalogue](https://meta.wikimedia.org/w/index.php?oldid=31435557) was at revision 31435557 at 03:37:49, 03:48:46, 21:28:54 and 21:48:40 UTC. All five tables were considered for these findings. A full review of every indexed page, history and summary remains separate.
+The three runs used policy-search 0.2.0, Codex CLI 0.179.0 and project Python 3.14.10. Each checked the [frozen plan](2026-12-22-discovery-scope.md) against fresh SiteMatrix data. The same 808 eligible database names were present, including the separate 108-site pilot. Batches 1–9 are disjoint. All selected sites remained eligible. The [catalogue](https://meta.wikimedia.org/w/index.php?oldid=31435557) was at revision 31435557 at 03:37:49, 03:48:46, 21:28:54 and 21:48:40 UTC on 22 December and at 22:12:44, 22:13:36 and 22:24:08 UTC on 23 December. All five tables were considered for these findings. A full review of every indexed page, history and summary remains separate.
 
 | Batch | Sites | Searches | Hits | Distinct hit pages | Project titles | Local pages retrieved | Site API attempts |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -87,37 +112,41 @@ The two runs used policy-search 0.2.0, Codex CLI 0.179.0 and project Python 3.14
 | 4 | 25 | 53 | 394 | 339 | 12,843 | 457 | 247 |
 | 5 | 25 | 53 | 226 | 199 | 8,529 | 273 | 172 |
 | 6 | 25 | 53 | 154 | 141 | 3,238 | 199 | 163 |
-| **Total** | 150 | 320 | 1,490 | 1,321 | 62,473 | 1,837 | 1,153 |
+| 7 | 25 | 56 | 236 | 202 | 2,763 | 269 | 171 |
+| 8 | 25 | 54 | 249 | 221 | 11,916 | 279 | 184 |
+| 9 | 25 | 56 | 185 | 165 | 8,890 | 217 | 171 |
+| **Total** | 225 | 486 | 2,160 | 1,909 | 86,042 | 2,602 | 1,679 |
 
 | Family | Expansion sites | Partial | Unstarted | Failed | Complete | Site API attempts |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Wikipedia | 294 | 63 | 231 | 0 | 0 | 570 |
-| Wiktionary | 140 | 30 | 110 | 0 | 0 | 192 |
-| Wikibooks | 76 | 16 | 60 | 0 | 0 | 100 |
-| Wikiquote | 75 | 16 | 59 | 0 | 0 | 103 |
-| Wikisource | 73 | 16 | 57 | 0 | 0 | 121 |
-| Wikivoyage | 26 | 6 | 20 | 0 | 0 | 42 |
-| Wikiversity | 16 | 3 | 13 | 0 | 0 | 25 |
-| Total | 700 | 150 | 550 | 0 | 0 | 1,153 |
+| Wikipedia | 294 | 95 | 199 | 0 | 0 | 791 |
+| Wiktionary | 140 | 45 | 95 | 0 | 0 | 277 |
+| Wikibooks | 76 | 24 | 52 | 0 | 0 | 168 |
+| Wikiquote | 75 | 24 | 51 | 0 | 0 | 165 |
+| Wikisource | 73 | 24 | 49 | 0 | 0 | 184 |
+| Wikivoyage | 26 | 8 | 18 | 0 | 0 | 56 |
+| Wikiversity | 16 | 5 | 11 | 0 | 0 | 38 |
+| Total | 700 | 225 | 475 | 0 | 0 | 1,679 |
 
 ### How to read the counts
 
-- Searches count successful discovery search responses, including one continuation on Bengali Wikipedia. The 300 primary queries covered project and help namespaces resolved with siteinfo. There were also 16 Wikisource OCR and machine translation queries, two draft searches (Afrikaans and Azerbaijani) and one additional Bashkir project search. All search and non-redirect project-title continuations were exhausted. Secondary checks included Wikidata sitelinks, selected local indexes, categories, backlinks, discussions and histories. A targeted Persian Wiktionary talk search is included in API attempts only.
-- Of 150 sites, 136 returned at least one hit. All 1,321 distinct hit pages were retrieved for screening, including 679 in batches 4–6. Local pages include additional context and verification pages. Counts deduplicate by site and page ID. Global announcements, article lists and unrelated abbreviations generated false positives. Automated screening and targeted reading leave individual decisions outstanding.
-- Wikidata supplied local terms for 107 sites. Another 31 had supplementary terms, sometimes in a regional or fallback language. Twelve sites used only the base terms. These were the Old English and Cherokee editions of both Wikipedia and Wiktionary, the Obolo, Kotava, Cheyenne, Dagbani, Dagaare and Dinka Wikipedias, and the Divehi and Fijian Wiktionaries. Local vocabulary and secondary discovery remain incomplete. Silence in this report cannot establish that a site has no rule.
+- Searches count successful discovery search responses, including one continuation on Bengali Wikipedia. Each site had two primary searches covering project and help namespaces resolved with siteinfo. Eight long queries in batches 7–9 were each split in two. There were also 24 Wikisource OCR and machine translation queries, two draft searches (Afrikaans and Azerbaijani) and one additional Bashkir project search. All search and non-redirect project-title continuations were exhausted. Secondary checks included Wikidata sitelinks, selected local indexes, categories, backlinks, discussions and histories. Targeted follow-up searches on Persian Wiktionary, Spanish Wikisource and Irish Wikipedia count towards API attempts only.
+- Of 225 sites, 208 returned at least one hit. All 1,909 distinct discovery hit pages were retrieved for screening, including 642 in batches 1–3, 679 in batches 4–6 and 588 in batches 7–9. Local pages include additional context and verification pages. Counts deduplicate by site and page ID. Global announcements, article lists and unrelated abbreviations generated false positives. Automated screening and targeted reading leave individual decisions outstanding.
+- Wikidata supplied local terms for 163 sites. Another 42 had supplementary terms, sometimes in a regional or fallback language. Twenty sites used only the base terms. In batches 1–6 these were the Old English and Cherokee editions of both Wikipedia and Wiktionary, the Obolo, Kotava, Cheyenne, Dagbani, Dagaare and Dinka Wikipedias, and the Divehi and Fijian Wiktionaries. In batches 7–9 they were `dvwiki`, `dzwiki`, `fatwiki`, `fjwiki`, `guwwiktionary`, `gpewiki`, `gurwiki` and `guwwiki`. Local vocabulary and secondary discovery remain incomplete. Silence in this report cannot establish that a site has no rule.
 
 ### Requests and recovery
 
-| Batches | UTC on 22 December 2026 | API attempts | Successful | Recovery |
+| Batches | December 2026 (UTC) | API attempts | Successful | Recovery |
 | --- | --- | ---: | ---: | --- |
-| 1–3 | 03:37:46–03:48:46 | 584 | 581 | Three temporary search errors on Awadhi Wikipedia, Betawi Wiktionary and Bulgarian Wiktionary cleared on retry. |
-| 4–6 | 21:28:33–21:48:40 | 592 | 546 | 37 name-resolution failures, two other timeouts and seven busy-search errors. Every affected request succeeded on retry. |
-| **Total** | | **1,176** | **1,127** | **49 unsuccessful attempts, no outstanding request failures.** |
+| 1–3 | 22 Dec, 03:37:46–03:48:46 | 584 | 581 | Three temporary search errors on Awadhi Wikipedia, Betawi Wiktionary and Bulgarian Wiktionary cleared on retry. |
+| 4–6 | 22 Dec, 21:28:33–21:48:40 | 592 | 546 | 37 name-resolution failures, two other timeouts and seven busy-search errors. Every affected request succeeded on retry. |
+| 7–9 | 23 Dec, 22:10:38–22:24:08 | 541 | 524 | 13 connection failures and four busy-search errors cleared on retry. |
+| **Total** | | **1,717** | **1,651** | **66 unsuccessful attempts, no outstanding request failures.** |
 
-The 1,153 site attempts include retries. The 23 other attempts covered Meta (10), Wikidata (10), English Wikipedia (2) and the Belarusian link target outside the selection (1). A separate HTTP redirect check confirmed the Assamese draft link. The Afrikaans policy title in projectspace and the Assamese draft’s talk page returned missing. A missing title cannot establish repeal.
+The 1,679 site attempts include retries. The 38 other attempts covered Meta (18), Wikidata (15), English Wikipedia (4) and the Belarusian link target outside the selection (1). A separate HTTP redirect check confirmed the Assamese draft link. The Afrikaans policy title in projectspace and the Assamese draft’s talk page returned missing. A missing title cannot establish repeal.
 
 ### Next work
 
-Continue this report with expansion batch **7**. Of the 700 additional sites, 150 have partial coverage, 550 are unstarted and none are certified complete. The 108 pilot sites also remain partial. Keep translations, status and table eligibility open for local review before sharing. No baseline was advanced.
+Continue this report with expansion batch **10**. Of the 700 additional sites, 225 have partial coverage, 475 are unstarted and none are certified complete. The 108 pilot sites also remain partial. Keep translations, status and table eligibility open for local review before sharing. No baseline was advanced.
 
-The frozen plan, exact queries, raw responses, site ledgers and review records remain in the ignored run directories `runs/2026-12-22-expansion-01-03/` and `runs/2026-12-22-expansion-04-06/`.
+The frozen plan, exact queries, raw responses, site ledgers and review records remain in the ignored run directories `runs/2026-12-22-expansion-01-03/`, `runs/2026-12-22-expansion-04-06/` and `runs/2026-12-23-expansion-07-09/`.
